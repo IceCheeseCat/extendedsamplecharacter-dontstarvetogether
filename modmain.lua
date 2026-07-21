@@ -41,7 +41,7 @@ local require = GLOBAL.require
 local STRINGS = GLOBAL.STRINGS
 
 -- The character select screen lines
-STRINGS.CHARACTER_TITLES.atago = "The Sample Character"
+STRINGS.CHARACTER_TITLES.atago = "The Heavy Cruiser final boss."
 STRINGS.CHARACTER_NAMES.atago = "Atago"
 STRINGS.CHARACTER_DESCRIPTIONS.atago = "*Perk 1\n*Perk 2\n*Perk 3"
 STRINGS.CHARACTER_QUOTES.atago = "\"Quote\""

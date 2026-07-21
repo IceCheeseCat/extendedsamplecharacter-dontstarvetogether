@@ -1,11 +1,11 @@
 -- This information tells other players more about the mod
-name = "Extended Sample Character"
-description = "A character template for Don't Starve Together."
-author = "Dragon Wolf Leo"
-version = "1.2.5" -- This is the version of the template. Change it to your own number.
+name = "Atago, the Heavy Cruiser final boss"
+description = "Atago is a character mod for Don't Starve Together. She is a character from the game Kantai Collection. This mod adds Atago as a playable character in the game, complete with her own unique abilities and stats. Enjoy playing as Atago and explore the world of Don't Starve Together with her!"
+author = "IceCheeseCat"
+version = "0.0.1" -- This is the version of the template. Change it to your own number.
 
 -- This is the URL name of the mod's thread on the forum; the part after the ? and before the first & in the url
-forumthread = "/files/file/950-extended-sample-character/"
+forumthread = ""
 
 -- This lets other players know if your mod is out of date, update it to match the current version in the game
 api_version = 10
@@ -29,4 +29,15 @@ server_filter_tags = {
 "character",
 }
 
---configuration_options = {}
+-- configuration_options = {
+--     {
+--         name    = "max_health",
+--         label   = "Max Health",
+--         options = {
+--             {description = "150",    data = 150},
+--             {description = "200", data = 200},
+--             {description = "250",   data = 250},
+--         },
+--         default = 200,
+--     }
+-- }
