@@ -1,6 +1,7 @@
 PrefabFiles = {
 	"atago",
 	"atago_none",
+    "bucket"
 }
 
 Assets = {
@@ -33,6 +34,17 @@ Assets = {
 	
 	Asset( "IMAGE", "images/names_gold_atago.tex" ),
     Asset( "ATLAS", "images/names_gold_atago.xml" ),
+    Asset( "ATLAS", "images/names_atago.xml" ),
+	
+	Asset( "IMAGE", "images/bucket.tex" ),
+    Asset( "ATLAS", "images/bucket.xml" ),
+
+	Asset( "IMAGE", "images/bucket_x2.tex" ),
+    Asset( "ATLAS", "images/bucket_x2.xml" ),
+    
+	Asset( "IMAGE", "images/bucket_x4.tex" ),
+    Asset( "ATLAS", "images/bucket_x4.xml" ),
+
 }
 
 AddMinimapAtlas("images/map_icons/atago.xml")
